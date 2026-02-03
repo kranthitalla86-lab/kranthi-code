@@ -1,0 +1,91 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+<body>
+    <div class="container">
+
+        <form>
+            <label for="name">Name: </label>
+            <input type="text"  id="name" name="name" placeholder="EX.shield" required>
+            <label for="email" >Email: </label>
+            <input type="email" id="email" name="email" >
+            <h2>Position:</h2>
+            <select id="position">
+                    <option >Manager</option>
+                     <option>Developer</option>
+                     <option selected>Cloud Engineer</option>
+                     <option>Web Developer</option>
+                </select>
+
+                <fieldset class="radio-group"><legend>Job Type</legend>
+     
+                <input type="radio" id="radio1" name="availability">
+                            <label for="radio1">Full Time </label>
+          
+                <input type="radio" id="btn" name="availability">
+                 <label for="btn">Part Time</label>
+
+                </fieldset>
+                
+            <textarea id="message" rows="5", cols="50" placeholder=" Addition message...">
+                  Addition message...
+                </textarea>
+                <button type="submit">Submit</button>
+            </form>
+
+    </div>
+
+</body>
+</html>
+
+** end of index.html **
+
+** start of styles.css **
+
+body{
+  background-color: aliceblue;
+  text-align: center;
+}
+input:focus, textarea:focus{
+  border-color: red;
+}
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+
+}
+button:hover{
+   background-color: mintcream;
+}
+.radio-group input[type="radio"]:checked{
+  border-color: brown;
+  
+  background-color: #007bff; 
+  box-shadow: 0 0 5px grey;
+}
+
+ #radio1:checked + label {
+  color: #007bff; 
+}
+#btn:checked + label {
+  color: #007bff; 
+}
+/* Targets test 19 */
+input:first-of-type {
+  border: 2px solid #333; /* 
+}
+
+
+
+
+** end of styles.css **
+
